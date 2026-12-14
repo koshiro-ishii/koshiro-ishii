@@ -17,9 +17,9 @@
 
 | 作品 | 内容 | 技術 | 形態 |
 |---|---|---|---|
-| [gomoku-ai](https://github.com/koshiro-ishii/gomoku-ai) | 五目並べAI。ランダム→1手読み→MinMax探索と段階的に強化 | Python | 個人 |
+| gomoku-ai（公開準備中） | 五目並べAI。ランダム→1手読み→MinMax探索と段階的に強化 | Python | 個人 |
 | [wall-breaker](https://github.com/koshiro-ishii/wall-breaker) | アイテム付きブロック崩し。リーダーとして意見をまとめ、授業でS評価 | Python / pygame | 5人チーム |
-| [back-room-dungeon](https://github.com/koshiro-ishii/back-room-dungeon) | 敵の視線を避けて鍵を集め脱出するターン制ゲーム。敵の処理を担当 | Python | 4人チーム |
+| back-room-dungeon（公開準備中） | 敵の視線を避けて鍵を集め脱出するターン制ゲーム。敵の処理を担当 | Python | 4人チーム |
 
 ## 🔧 個人開発（コードは非公開）
 
